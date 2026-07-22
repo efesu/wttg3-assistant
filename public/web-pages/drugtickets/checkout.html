@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <title>Drug Tickets</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <link rel="stylesheet" href="../Global/reset.css"/>
+    <script type="text/javascript" src="../Global/Basic.js"></script>
+    <style>
+        p{font-family: Lato-Bold;}
+    </style>
+
+<link rel="stylesheet" href="../tracker-key-cues.css">
+</head>
+<body>
+
+<header>
+    <img src="img/rXClipboard.png" alt="Logo">
+    <h1>Drug <a class="CFTAG">Tickets</a></h1>
+</header>
+
+<main>
+    <p>
+        Fill out the two sections below to move along the <a class="CPTAG">checkout</a> process.<em class="PTAG text-dark"></em>
+    </p><br>
+    <p>
+        If you are ordering <a class="CFTAG">multiple</a> items from<em class="PTAG text-dark"></em> different <a class="CPTAG">listings</a> you will need to perform this step every time.
+    </p><br>
+    <p>
+        The next <a class="CFTAG">page</a> will <a class="CPTAG">calculate</a> your total charge.
+    </p>
+
+</main><br><br><br>
+<div class="proceedinfo">
+    <input type="email" name="email" id="emailinput" placeholder="Enter email contact">
+    <input type="text" name="address" id="addressinput" placeholder="Enter shipping address">
+    <a onClick="if(document.getElementById('emailinput').value != '' && document.getElementById('addressinput') != '') LinkClick('error.html')" class="active"></a>
+    <em class="PTAG text-dark" style="position: absolute; margin-left: 700px; margin-top: 65px; font-size: 0.7em;"></em>
+</div>
+<em class="PTAG text-dark" style="position: absolute; left: 5px; bottom: 0;"></em>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no" />
+  <meta name="description" content="" />
+  <title>MORS n MORE MARKET</title>
+  <link rel="stylesheet" href="../Global/reset.css" />
+  <link rel="stylesheet" href="style.css" type="text/css" />
+  <script type="text/javascript" src="../Global/Basic.js"></script>
+  <script src="validate.js" defer></script>
+
+<link rel="stylesheet" href="../tracker-key-cues.css">
+</head>
+
+<body id="page">
+  <div id="container">
+    <div class="nav">
+      <div class="logo">
+        <em class="PTAG"></em>MORS <span class="smaller">N</span> MORE MARKET
+      </div>
+      <div class="nav-list">
+        <a onClick="LinkClick('index.html')">Welcome</a>
+        <a onClick="LinkClick('menu.html')">Menu</a>
+        <a onClick="LinkClick('order.html')">Order now</a>
+      </div>
+    </div>
+    <div id="content">
+      <h1>ORDER NOW</h1>
+      <form id="orderCard">
+        <table>
+          <tbody>
+            <tr>
+              <td class="pb50">ITEM:</td>
+              <td class="pb50">QUANTITY (kg):<em class="PTAG"></em></td>
+            </tr>
+            <tr>
+              <td>MEAT</td>
+              <td>
+                <input class="qty-input" type="number" name="meat-qty" id="meat-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>DEEP<em class="PTAG"></em> FRIED TRIMMINGS</td>
+              <td>
+                <input class="qty-input" type="number" name="trimming-qty" id="trimming-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>FAMILY CHILI</td>
+              <td>
+                <input class="qty-input" type="number" name="chili-qty" id="chili-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>TONGUE AND CHEEK</td>
+              <td>
+                <input class="qty-input" type="number" name="tounge-cheek-qty" id="tounge-cheek-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>PIGGIES IN A BLANKET</td>
+              <td>
+                <input class="qty-input" type="number" name="piggies-qty" id="piggies-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>THE PRIME</td>
+              <td>
+                <input class="qty-input" type="number" name="prime-qty" id="prime-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>HONEST MEAL</td>
+              <td>
+                <input class="qty-input" type="number" name="honest-meal-qty" id="honest-meal-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>HOME <a class="CFTAG">COOKING</a></td>
+              <td>
+                <input class="qty-input" type="number" name="home-cooking-qty" id="home-cooking-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>TOP SHELF</td>
+              <td>
+                <input class="qty-input" type="number" name="top-shelf-qty" id="top-shelf-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>ANGEL FOOD <a class="CPTAG">CAKE</a></td>
+              <td>
+                <input class="qty-input" type="number" name="angle-cake-qty" id="angle-cake-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>PUDDING</td>
+              <td>
+                <input class="qty-input" type="number" name="pudding-qty" id="pudding-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>ARM</td>
+              <td>
+                <input class="qty-input" type="number" name="arm-qty" id="arm-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>APPENDAGE</td>
+              <td>
+                <input class="qty-input" type="number" name="appendage-qty" id="appendage-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>LEG<em class="PTAG"></em></td>
+              <td>
+                <input class="qty-input" type="number" name="leg-qty" id="leg-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>SKIN</td>
+              <td>
+                <input class="qty-input" type="number" name="skin-qty" id="skin-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>LIVER</td>
+              <td>
+                <input class="qty-input" type="number" name="liver-qty" id="liver-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>KIDNEY</td>
+              <td>
+                <input class="qty-input" type="number" name="kidney-qty" id="kidney-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>HEART</td>
+              <td>
+                <input class="qty-input" type="number" name="heart-qty" id="heart-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td>STOMACH</td>
+              <td>
+                <input class="qty-input" type="number" name="stomach-qty" id="stomach-qty" min="0">
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><em class="PTAG"></em></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="orderText">
+          <h2 id="qty-not-met">REQUEST MORE THAN 5kg FOR 10% OFF YOUR ORDER!</h2>
+          <h2 id="qty-met">MIN QUANTITY MET. YOU ARE SAVING 10% ON THIS ORDER!</h2>
+        </div>
+        <div class="orderText">
+          <h2>CONTACT INFO:</h2>
+          <input type="text" name="contact-input" id="contact-input">
+        </div>
+        <a id="orderBtn" onClick="submitOrder()"> REQUEST </a>
+        <br>
+        <p id="error-msg">Your order is empty.</p>
+        <div id="thanks">
+          Frequent changes in supply and demand lead prices to fluctuate at a
+          rapid <a class="CPTAG">rate</a>. <em class="PTAG"></em>Please fill out the form and we will quote you a price
+          for your order. Additionally an expected fulfillment time will be
+          attached. <br><br>
+          Thank you for choosing Mors-N-More for your <a class="CFTAG">meat</a>.
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>

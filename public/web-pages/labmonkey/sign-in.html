@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no">
+    <meta name="description" content="">
+    <title>Lab Monkey</title>
+    <link rel="stylesheet" href="../Global/reset.css" />
+    <link rel="stylesheet" href="fonts.css">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <script type="text/javascript" src="../Global/Basic.js"></script>
+
+<link rel="stylesheet" href="../tracker-key-cues.css">
+</head>
+<body>
+    <div id="logo">
+        <span id="logo1">L</span>
+        <span id="logo2">A</span>
+        <a class="CPTAG"><span id="logo3">B</span></a>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <a class = "CFTAG"><span id="logo4">M</span></a>
+        <span id="logo5">O</span>
+        <span id="logo6">N</span>
+        <span id="logo7">K</span>
+        <a class="CPTAG"><span id="logo8">E</span></a>
+        <span id="logo9">Y</span>
+    </div>
+    <nav>
+        <table>
+            <tr>
+                <td style="width: 15%;"><a onClick="LinkClick('index.html')" class="active">HOME</a></td>
+                <td style="width: 22%;"><a onClick="LinkClick('sign-in.html')" class="active">PURCHASE</a></td>
+                <td style="width: 23%; word-wrap: break-word;"><a onClick="LinkClick('error.html')"
+                        class="active">DOCUMENTA<br>TION</a></td>
+                <td style="width: 22%; word-wrap:break-word;"><a onClick="LinkClick('catalog.html')"
+                        class="active">MEDICATION<br>S</a></td>
+                <td style="width: 26%;"><a onClick="LinkClick('sign-in.html')" class="active">SIGN-IN</a></td>
+            </tr>
+        </table>
+    </nav>
+    <main
+        style="background-image: url(img/loginBackground.png); width: 750px; height: 510px; background-repeat: no-repeat; zoom: 1.1;">
+        <br>
+        <div id="login">
+            <br>
+            <h3 class="bold">Welcome to <a class="CPTAG bold">Lab</a> <a class="CFTAG bold">Monkey</a></h3>
+            <em class="PTAG text-dark" style="position: absolute;font-size: 0.8em;"></em>
+            <input type="text" name="medName" id="username">
+            <input type="password" name="medpassword" id="password">
+            <button id="signinbtn" type="button" onClick="LinkClick('sign-in.html')"></button>
+            <em class="PTAG text-dark" style="position: absolute;font-size: 0.8em; margin-left: -10px;"></em>
+            <br><br>
+            <a onClick="LinkClick('error.html')" class="active">
+                <h3 class="bold underlined left" style="margin-left: 80px;">No account? Register here.</h3>
+            </a>
+            <br><br>
+        </div>
+        <em class="PTAG text-dark" style="position: absolute;font-size: 0.8em;"></em>
+        <em class="PTAG text-dark"
+            style="position: absolute;font-size: 0.8em; margin-left: -370px; margin-top: 30px; color: rgb(168, 167, 167);"></em>
+    </main>
+    <br><br><br>
+    <script type="text/javascript" src="sign.js"></script>
+</body>
+</html>

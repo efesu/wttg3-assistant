@@ -1,0 +1,49 @@
+/* Tracker-only annotation layer. Original game files remain otherwise intact. */
+.CPTAG {
+    background: #efd6ff;
+    border: 3px solid #8e3ebc;
+    box-decoration-break: clone;
+    color: #481364 !important;
+    cursor: help;
+    font-weight: 700;
+    padding: 0 3px;
+    text-decoration: underline 3px solid #8e3ebc;
+    text-underline-offset: 3px;
+}
+
+.CFTAG {
+    background: #c9fff4;
+    border: 3px solid #0a9b86;
+    box-decoration-break: clone;
+    color: #005e50 !important;
+    cursor: help;
+    font-weight: 700;
+    padding: 0 3px;
+    text-decoration: underline 3px solid #0a9b86;
+    text-underline-offset: 3px;
+}
+
+.PTAG {
+    background: #ef3f62;
+    border: 3px solid #8f1130;
+    box-shadow: 0 0 0 3px #ffc5d0;
+    display: inline-block;
+    height: 0.9em;
+    min-width: 0.9em;
+    position: relative;
+    vertical-align: -0.15em;
+}
+
+.PTAG::after {
+    color: #ffffff;
+    content: "?";
+    font-family: Arial, sans-serif;
+    font-size: 0.78em;
+    font-style: normal;
+    font-weight: 700;
+    left: 50%;
+    line-height: 1;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}

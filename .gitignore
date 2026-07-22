@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.next/
+.vinext/
+.wrangler/
+.eslintcache
+*.log
+*.tar
+*.tar.gz
+.env
+.env.*
+!.env.example
