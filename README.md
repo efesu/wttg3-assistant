@@ -2,6 +2,8 @@
 
 An unofficial second-screen companion for **Welcome to the Game III**. It helps players organize the sites imported from Codex of Silence, Toxic Delights, and The Red Mirror without connecting to or modifying the game.
 
+**Live site:** [efesu.github.io/wttg3-assistant](https://efesu.github.io/wttg3-assistant/)
+
 ## Features
 
 - Independent site lists for all three Deep Wikis
@@ -30,6 +32,8 @@ Production checks:
 npm run build
 npm test
 ```
+
+GitHub Pages is deployed automatically from `main` through the included GitHub Actions workflow.
 
 ## Disclaimer
 
